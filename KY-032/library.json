@@ -1,0 +1,19 @@
+{
+    "name": "KY-032",
+    "version": "1.0.0",
+    "description": "Arduino library for KY-032 infrared obstacle sensor",
+    "keywords": [
+        "arduino",
+        "sensor",
+        "infrared",
+        "obstacle"
+    ],
+    "authors": [
+        {
+            "name": "Dmitrii Kabachkov"
+        }
+    ],
+    "license": "MIT",
+    "frameworks": "arduino",
+    "platforms": "atmelavr"
+}
